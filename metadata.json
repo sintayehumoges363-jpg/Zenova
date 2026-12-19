@@ -1,0 +1,6 @@
+{
+  "name": "ZENOVA",
+  "description": "Offline-first mindful journal and reflection space designed for low bandwidth with on-device photo compression and JSON backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

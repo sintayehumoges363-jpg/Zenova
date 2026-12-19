@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">ZENOVA</string>
+    <string name="tagline">Calm thoughts. Stored locally.</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_feed">Feed</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_sync">Sync</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Actions -->
+    <string name="action_new_entry">New entry</string>
+    <string name="action_publish">Publish</string>
+    <string name="action_save_draft">Save draft</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_share">Share</string>
+    <string name="action_back">Back</string>
+    <string name="action_bookmark">Save entry</string>
+    <string name="action_unbookmark">Remove from saved</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_attach_photo">Attach photo</string>
+    <string name="action_remove_photo">Remove photo</string>
+    <string name="action_write_first">Write your first entry</string>
+    <string name="action_export_json">Export backup (.json)</string>
+    <string name="action_import_json">Import backup (.json)</string>
+    <string name="action_save_profile">Save profile</string>
+    <string name="action_clear_filters">Clear filters</string>
+    <string name="action_discard">Discard</string>
+    <string name="action_keep_editing">Keep editing</string>
+    <string name="action_search">Search reflections</string>
+    <string name="action_clear_search">Clear search</string>
+
+    <!-- Composer hints -->
+    <string name="publish_disabled_both">Add a title and reflection text to publish.</string>
+    <string name="publish_disabled_title">Add a title to publish this entry.</string>
+    <string name="publish_disabled_body">Write your reflection text to publish.</string>
+    <string name="publish_ready">Ready to publish offline.</string>
+
+    <!-- Empty states -->
+    <string name="empty_published_title">No published entries yet</string>
+    <string name="empty_published_body">When you publish a reflection, it appears here and in your Feed. Everything stays safely on your device.</string>
+    <string name="empty_drafts_title">No drafts saved</string>
+    <string name="empty_drafts_body">Save an unfinished thought anytime to come back to it later, even with zero signal.</string>
+    <string name="empty_saved_title">Nothing saved yet</string>
+    <string name="empty_saved_body">Tap the bookmark icon on any reflection in your Feed to keep it handy here for quiet reading.</string>
+    <string name="empty_feed_filter_title">No matching reflections</string>
+    <string name="empty_feed_filter_body">Try another category or clear your search to see all available reflections.</string>
+
+    <!-- Categories -->
+    <string name="cat_all">All</string>
+    <string name="cat_gratitude">Gratitude</string>
+    <string name="cat_mindfulness">Mindfulness</string>
+    <string name="cat_reflection">Reflection</string>
+    <string name="cat_daily_note">Daily Note</string>
+    <string name="cat_nature">Nature</string>
+    <string name="cat_goals">Goals</string>
+
+    <!-- Moods -->
+    <string name="mood_peaceful">Peaceful</string>
+    <string name="mood_grateful">Grateful</string>
+    <string name="mood_hopeful">Hopeful</string>
+    <string name="mood_focused">Focused</string>
+    <string name="mood_rested">Rested</string>
+</resources>
